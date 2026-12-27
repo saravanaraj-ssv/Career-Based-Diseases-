@@ -1,0 +1,6 @@
+{
+  "name": "Career based diseases",
+  "description": "Free open-source guide to career-based diseases, hidden workplace dangers, precautions, daily prevention, and affordable protective products for 1,500+ jobs.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
