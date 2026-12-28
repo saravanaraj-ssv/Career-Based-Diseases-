@@ -7,6 +7,15 @@
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 [![Gemini API](https://img.shields.io/badge/Powered%20by-Gemini-4285F4?logo=google&logoColor=white)](https://ai.google.dev)
 
+<p align="center">
+  <a href="https://github.com/saravanaraj-ssv/Career-Based-Diseases-/releases/download/v1.0.0/career-based-diseases-editorial-4k.mp4">
+    <img src=".github/demo-preview.gif" alt="Career Based Diseases — 4K Editorial Promo Preview" width="760" />
+  </a>
+</p>
+<p align="center">
+  <a href="https://github.com/saravanaraj-ssv/Career-Based-Diseases-/releases/download/v1.0.0/career-based-diseases-editorial-4k.mp4"><strong>▶️ Watch the full 60-second 4K promo video (with sound)</strong></a>
+</p>
+
 A free, open-source occupational health guide mapping **1,500+ careers** across **12+ sectors** to common workplace diseases, hidden dangers, daily precautions, preventive exercises, break timers, and affordable protective gear.
 
 ## Why I Built This
