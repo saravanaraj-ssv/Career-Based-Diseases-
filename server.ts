@@ -4,7 +4,6 @@ import express, { Request, Response } from 'express';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { GoogleGenAI } from '@google/genai';
-import { createServer as createViteServer } from 'vite';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -19,7 +18,7 @@ const audioAi =
     ? new GoogleGenAI({
         apiKey: process.env.GEMINI_API_KEY,
         apiVersion: 'v1beta',
-        httpOptions: { headers: { 'User-Agent': 'aistudio-build' } },
+        httpOptions: { headers: { 'User-Agent': 'CareerBasedDiseases/1.0' } },
       })
     : null;
 
@@ -30,7 +29,7 @@ function getAiClient(): GoogleGenAI | null {
   }
   return new GoogleGenAI({
     apiKey,
-    httpOptions: { headers: { 'User-Agent': 'aistudio-build' } },
+    httpOptions: { headers: { 'User-Agent': 'CareerBasedDiseases/1.0' } },
   });
 }
 
@@ -733,6 +732,7 @@ For spine/joint/dust conditions, use accurate anatomical labels (e.g., L3-L4 / L
   });
 
   if (process.env.NODE_ENV !== 'production') {
+    const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: { middlewareMode: true },
       appType: 'spa',
